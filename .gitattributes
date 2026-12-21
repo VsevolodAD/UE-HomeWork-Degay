@@ -1,0 +1,11 @@
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.cs text eol=lf
+*.ini text eol=lf
+*.bat text eol=crlf
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.png binary
+*.wav binary

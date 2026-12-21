@@ -1,0 +1,15 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+.vscode/
+*.VC.db
+*.sln
+*.slnx
+*.user
+*.suo
+*.log
+*.pdb
+Build/*/FileOpenOrder/
